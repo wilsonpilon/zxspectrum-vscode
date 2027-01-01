@@ -1,5 +1,11 @@
 # Basic Dignified ZX Spectrum
 
+> **This extension is retired.** ZX Spectrum BASIC support now lives
+> in [goBaDig](https://github.com/wilsonpilon/goBaDig), a single Go
+> binary with no Python dependency, covering MSX, ZX-81 and ZX
+> Spectrum. Install **BASIC for MSX, ZX-81, ZX-Spectrum** from the
+> VS Code Marketplace instead.
+
 VSIX 1.10.1, companion for Spectrum module 1.10.0, for both 48K and 128K.
 Adds DZS/AZS highlighting and
 Dignified snippets. It does not include Python, the converter, ROMs or EightyOne.

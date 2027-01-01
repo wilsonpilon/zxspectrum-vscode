@@ -1,12 +1,16 @@
 {
   "name": "zxspectrum-basic",
-  "version": "1.11.1",
+  "version": "1.12.0",
   "publisher": "WilsonPilon",
   "author": "Wilson Pilon",
   "displayName": "ZX Spectrum Basic",
-  "description": "ZX Spectrum (Sinclair BASIC) language support, snippets and build tasks for Basic Dignified",
+  "description": "RETIRED - see goBaDig. ZX Spectrum (Sinclair BASIC) language support, snippets and build tasks for Basic Dignified",
   "homepage": "https://github.com/wilsonpilon/basic-dignified/tree/suporte-zxspectrum",
   "icon": "icon.png",
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/wilsonpilon/basic-dignified.git"
@@ -33,6 +37,7 @@
     "README.md",
     "LICENSE",
     "icon.png",
+    "extension.js",
     "config/**",
     "snippets/**",
     "syntaxes/**",
